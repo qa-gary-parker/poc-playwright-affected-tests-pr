@@ -44,6 +44,7 @@ Limits: one 12-test suite with one tag per spec file, and a map written for this
 - `scripts/scenarios.mjs`: the 8 seeded changes.
 - `scripts/measure.mjs`: for each scenario, makes a temporary worktree with one commit on top of `HEAD` and runs the 3 methods with `HEAD` as the base. Raw output per run in `results/runs/<scenario>/<method>/`: `stdout.txt`, `report.json` (Playwright JSON reporter), `run.json` (exit code, wall time), and `result.json` for `playwright-affected`. Local paths in the raw files are replaced with `.` and `~`.
 - `scripts/summarize.mjs`: builds `results/summary.json` and `results/summary.md` from the raw files.
+- `results/ci/pr-1.txt`: the job log of the workflow on [pull request #1](https://github.com/qa-gary-parker/poc-playwright-affected-tests-pr/pull/1), the app-checkout bug in GitHub Actions: `select` chose 6 of 12 tests, and `applies a coupon` failed with `£23.90` where it expects `£21.60`.
 - `results/env.json`: Node, Playwright and playwright-affected versions, OS and CPU count of the measured run.
 
 ## Method

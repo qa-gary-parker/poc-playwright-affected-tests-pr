@@ -1,0 +1,62 @@
+# GitHub Actions run 46187146156, pull request #1 (demo/coupon-bug), job log excerpt
+# https://github.com/qa-gary-parker/poc-playwright-affected-tests-pr/actions/runs/46187146156
+jq '{mode, full_reason, selected, total, grep}' result.json
+shell: /usr/bin/bash -e {0}
+env:
+  BASE_REF: main
+##[endgroup]
+playwright-affected: selected (?:^|\s)(?:@checkout|@smoke)(?=\s|$) (6/12 tests)
+{
+  "mode": "selected",
+  "full_reason": null,
+  "selected": 6,
+  "total": 12,
+  "grep": "(?:^|\\s)(?:@checkout|@smoke)(?=\\s|$)"
+}
+##[group]Run GREP=""
+GREP=""
+if [ -f result.json ]; then GREP=$(jq -r '.grep // empty' result.json); fi
+npx playwright test ${GREP:+--grep "$GREP"}
+shell: /usr/bin/bash -e {0}
+##[endgroup]
+
+Running 6 tests using 4 workers
+
+  ✓  1 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (626ms)
+  ✓  4 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (741ms)
+  ✓  3 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (783ms)
+  ✓  5 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (340ms)
+  ✓  6 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (320ms)
+  ✘  2 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (5.7s)
+
+
+  1) tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout ───────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#total')
+    Expected: "£21.60"
+    Received: "£23.90"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#total') with timeout 5000ms
+      - waiting for locator('#total')
+        14 × locator resolved to <span id="total">£23.90</span>
+           - unexpected value "£23.90"
+
+
+      19 |     await shop.add('Fountain pen');
+      20 |     await checkout.applyCoupon('SAVE10');
+    > 21 |     await expect(checkout.total).toHaveText('£21.60');
+         |                                  ^
+      22 |   });
+      23 |
+      24 |   test('places an order', async ({ page }) => {
+        at /home/runner/work/poc-playwright-affected-tests-pr/poc-playwright-affected-tests-pr/tests/checkout.spec.ts:21:34
+
+    Error Context: test-results/checkout-checkout-applies-a-coupon/error-context.md
+
+  1 failed
+    tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout ────────────────────────────
+  5 passed (7.8s)
