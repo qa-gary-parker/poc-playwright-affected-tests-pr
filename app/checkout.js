@@ -3,7 +3,7 @@ let lines = [];
 
 export function totalFor(items, coupon) {
   const subtotal = items.reduce((sum, p) => sum + p.price, 0);
-  return subtotal * (1 - (coupons[coupon] ?? 0));
+  return subtotal - (coupons[coupon] ?? 0);
 }
 
 export function updateTotal(items) {
