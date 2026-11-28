@@ -19,6 +19,7 @@ Suite: a small static shop served by `webServer`, 12 tests in 4 spec files, one 
 
 - `--only-changed` caught 13 of the 27 broken tests. It selects a spec file when the spec, or a file the spec imports, changed. The tests reach the app over HTTP and import nothing from `app/`, so the 3 app changes selected 0 tests. A change to `playwright.config.ts` also selected 0 tests.
 - With 0 tests selected, `--only-changed` printed nothing and exited 0. In 4 of the 8 pull requests a bug that failed between 1 and 9 tests passed with exit 0.
+- Controls on `HEAD` (`results/runs/controls/`): `--grep` with a pattern that matches no test printed `Error: No tests found` and exited 1. `--only-changed` with no change printed nothing and exited 0.
 - `playwright-affected` caught 27 of 27. It ran 67 tests across the 8 pull requests; the full suite ran 96. It ran all 12 tests in 4 pull requests: twice for a full-run trigger, once for an unmapped file (`app/styles.css`), and once because the mapping for `app/search.js` selects every tag.
 - The docs-only pull request ran the 2 `@smoke` tests, which `always_run_tags` adds to every selection.
 

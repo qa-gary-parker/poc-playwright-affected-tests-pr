@@ -62,6 +62,20 @@ for (const s of scenarios) {
 }
 rmSync(tmpRoot, { recursive: true, force: true });
 
+// Controls on HEAD: how each method ends when it selects no tests
+const controls = {
+  'grep-no-match': ['playwright', 'test', '--grep', 'no-test-has-this-title'],
+  'only-changed-no-change': ['playwright', 'test', `--only-changed=${base}`],
+};
+for (const [name, args] of Object.entries(controls)) {
+  const dir = join('results/runs/controls', name);
+  mkdirSync(dir, { recursive: true });
+  const res = run('npx', args, repo);
+  writeFileSync(join(dir, 'stdout.txt'), res.out);
+  writeFileSync(join(dir, 'run.json'), JSON.stringify({ control: name, command: `npx ${args.join(' ')}`, exitCode: res.exitCode }, null, 2) + '\n');
+  console.log(`control ${name}: exit ${res.exitCode}`);
+}
+
 // The repo is public: replace the temp worktree and local checkout paths with ".", and the home folder with "~"
 const tmpPath = new RegExp(`${tmpRoot.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}/[^/"\\s]+`, 'g');
 const walk = (dir) => readdirSync(dir).flatMap((f) => (statSync(join(dir, f)).isDirectory() ? walk(join(dir, f)) : [join(dir, f)]));
