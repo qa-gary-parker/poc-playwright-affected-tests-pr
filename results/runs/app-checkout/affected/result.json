@@ -1,0 +1,25 @@
+{
+  "base_ref": "0737ae5c783dd6976d3b8aa07b1ba1145211656c",
+  "head_sha": "c71224a73fc0676489c1270eba363d4c7eb107c1",
+  "changed_files": [
+    "app/checkout.js"
+  ],
+  "mode": "selected",
+  "full_reason": null,
+  "trigger_paths": [],
+  "ignored_paths": [],
+  "unmapped_paths": [],
+  "tags": [
+    "@checkout",
+    "@smoke"
+  ],
+  "tests": [],
+  "projects": [],
+  "grep": "(?:^|\\s)(?:@checkout|@smoke)(?=\\s|$)",
+  "dead_entries": [],
+  "selected": 6,
+  "total": 12,
+  "selected_projects": [
+    ""
+  ]
+}

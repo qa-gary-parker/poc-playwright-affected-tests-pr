@@ -1,0 +1,24 @@
+{
+  "base_ref": "0737ae5c783dd6976d3b8aa07b1ba1145211656c",
+  "head_sha": "c153c4afbe247de83de9abafba1366ecb23c29af",
+  "changed_files": [
+    "app/styles.css"
+  ],
+  "mode": "full",
+  "full_reason": "unmapped_paths",
+  "trigger_paths": [],
+  "ignored_paths": [],
+  "unmapped_paths": [
+    "app/styles.css"
+  ],
+  "tags": [],
+  "tests": [],
+  "projects": [],
+  "grep": null,
+  "dead_entries": [],
+  "selected": 12,
+  "total": 12,
+  "selected_projects": [
+    ""
+  ]
+}

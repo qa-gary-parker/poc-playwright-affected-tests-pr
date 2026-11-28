@@ -1,0 +1,26 @@
+{
+  "base_ref": "0737ae5c783dd6976d3b8aa07b1ba1145211656c",
+  "head_sha": "352bfe981179154087dd91eb7e1fbf636dac3f89",
+  "changed_files": [
+    "README.md"
+  ],
+  "mode": "selected",
+  "full_reason": null,
+  "trigger_paths": [],
+  "ignored_paths": [
+    "README.md"
+  ],
+  "unmapped_paths": [],
+  "tags": [
+    "@smoke"
+  ],
+  "tests": [],
+  "projects": [],
+  "grep": "(?:^|\\s)(?:@smoke)(?=\\s|$)",
+  "dead_entries": [],
+  "selected": 2,
+  "total": 12,
+  "selected_projects": [
+    ""
+  ]
+}

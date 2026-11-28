@@ -1,0 +1,24 @@
+{
+  "base_ref": "0737ae5c783dd6976d3b8aa07b1ba1145211656c",
+  "head_sha": "90c6a0c15578c1dc9f1dabc9caca28eba696a91e",
+  "changed_files": [
+    "tests/pages/base-page.ts"
+  ],
+  "mode": "full",
+  "full_reason": "global_trigger",
+  "trigger_paths": [
+    "tests/pages/base-page.ts"
+  ],
+  "ignored_paths": [],
+  "unmapped_paths": [],
+  "tags": [],
+  "tests": [],
+  "projects": [],
+  "grep": null,
+  "dead_entries": [],
+  "selected": 12,
+  "total": 12,
+  "selected_projects": [
+    ""
+  ]
+}

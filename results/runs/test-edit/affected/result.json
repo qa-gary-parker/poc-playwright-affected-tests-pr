@@ -1,0 +1,26 @@
+{
+  "base_ref": "0737ae5c783dd6976d3b8aa07b1ba1145211656c",
+  "head_sha": "f1842c4b02513570b7caad51d014a0cc1a4c5f8a",
+  "changed_files": [
+    "tests/search.spec.ts"
+  ],
+  "mode": "selected",
+  "full_reason": null,
+  "trigger_paths": [],
+  "ignored_paths": [],
+  "unmapped_paths": [],
+  "tags": [
+    "@smoke"
+  ],
+  "tests": [
+    "search.spec.ts"
+  ],
+  "projects": [],
+  "grep": "(?:^|\\s)(?:@smoke)(?=\\s|$)|(?:^|\\s)(?:search\\.spec\\.ts)",
+  "dead_entries": [],
+  "selected": 5,
+  "total": 12,
+  "selected_projects": [
+    ""
+  ]
+}

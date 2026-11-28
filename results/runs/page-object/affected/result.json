@@ -1,0 +1,25 @@
+{
+  "base_ref": "0737ae5c783dd6976d3b8aa07b1ba1145211656c",
+  "head_sha": "b7d258043c96f3d8f1d642a322fd98173dc5f1c2",
+  "changed_files": [
+    "tests/pages/checkout-page.ts"
+  ],
+  "mode": "selected",
+  "full_reason": null,
+  "trigger_paths": [],
+  "ignored_paths": [],
+  "unmapped_paths": [],
+  "tags": [
+    "@checkout",
+    "@smoke"
+  ],
+  "tests": [],
+  "projects": [],
+  "grep": "(?:^|\\s)(?:@checkout|@smoke)(?=\\s|$)",
+  "dead_entries": [],
+  "selected": 6,
+  "total": 12,
+  "selected_projects": [
+    ""
+  ]
+}

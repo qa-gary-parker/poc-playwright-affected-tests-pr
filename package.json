@@ -1,7 +1,7 @@
 {
   "name": "poc-playwright-affected-tests-pr",
   "version": "1.0.0",
-  "description": "Run only the Playwright tests a pull request affects: --only-changed and playwright-affected on seven seeded changes",
+  "description": "Run only the Playwright tests a pull request affects: --only-changed and playwright-affected on eight seeded pull requests",
   "private": true,
   "type": "module",
   "license": "MIT",

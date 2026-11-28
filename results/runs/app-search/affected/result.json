@@ -1,0 +1,27 @@
+{
+  "base_ref": "0737ae5c783dd6976d3b8aa07b1ba1145211656c",
+  "head_sha": "ed047b4c519d19054482df06e8408c10eb0d8acf",
+  "changed_files": [
+    "app/search.js"
+  ],
+  "mode": "selected",
+  "full_reason": null,
+  "trigger_paths": [],
+  "ignored_paths": [],
+  "unmapped_paths": [],
+  "tags": [
+    "@cart",
+    "@checkout",
+    "@search",
+    "@smoke"
+  ],
+  "tests": [],
+  "projects": [],
+  "grep": "(?:^|\\s)(?:@cart|@checkout|@search|@smoke)(?=\\s|$)",
+  "dead_entries": [],
+  "selected": 12,
+  "total": 12,
+  "selected_projects": [
+    ""
+  ]
+}
