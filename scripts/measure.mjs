@@ -62,11 +62,11 @@ for (const s of scenarios) {
 }
 rmSync(tmpRoot, { recursive: true, force: true });
 
-// The repo is public: replace the temp worktree and local checkout paths with "."
+// The repo is public: replace the temp worktree and local checkout paths with ".", and the home folder with "~"
 const tmpPath = new RegExp(`${tmpRoot.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}/[^/"\\s]+`, 'g');
 const walk = (dir) => readdirSync(dir).flatMap((f) => (statSync(join(dir, f)).isDirectory() ? walk(join(dir, f)) : [join(dir, f)]));
 for (const path of walk('results/runs')) {
-  writeFileSync(path, readFileSync(path, 'utf8').replace(tmpPath, '.').replaceAll(repo, '.'));
+  writeFileSync(path, readFileSync(path, 'utf8').replace(tmpPath, '.').replaceAll(repo, '.').replaceAll(os.homedir(), '~'));
 }
 
 const pkg = (name) => JSON.parse(readFileSync(`node_modules/${name}/package.json`, 'utf8')).version;

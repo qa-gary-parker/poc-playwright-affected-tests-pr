@@ -1,0 +1,34 @@
+name: Playwright Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  playwright-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # select diffs against the base branch, so it needs the history
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Select the affected tests
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          rm -f result.json
+          PLAYWRIGHT_JSON_OUTPUT_NAME=list.json npx playwright test --list --reporter=json > /dev/null
+          npx playwright-affected select --config e2e-map.yml --base "origin/$BASE_REF" --list list.json --out result.json
+          jq '{mode, full_reason, selected, total, grep}' result.json
+      - name: Run the affected tests, or all of them on main
+        run: |
+          GREP=""
+          if [ -f result.json ]; then GREP=$(jq -r '.grep // empty' result.json); fi
+          npx playwright test ${GREP:+--grep "$GREP"}
