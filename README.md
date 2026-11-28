@@ -23,7 +23,7 @@ Suite: a small static shop served by `webServer`, 12 tests in 4 spec files, one 
 - `playwright-affected` caught 27 of 27. It ran 67 tests across the 8 pull requests; the full suite ran 96. It ran all 12 tests in 4 pull requests: twice for a full-run trigger, once for an unmapped file (`app/styles.css`), and once because the mapping for `app/search.js` selects every tag.
 - The docs-only pull request ran the 2 `@smoke` tests, which `always_run_tags` adds to every selection.
 
-Limits: one 12-test suite with one tag per spec file, and a map written for this app. A real map covers fewer files at first, and every unmapped change runs the full suite. Wall times are in the raw files (`run.json`) but not compared here: they are mostly browser and server start-up and 5 s timeouts, and the same full-suite run moved by several seconds between repeats of the matrix.
+Limits: one 12-test suite with one tag per spec file, and a map written for this app. A real map covers fewer files at first, and every unmapped change runs the full suite. Wall times are in the raw files (`run.json`) but not compared here: the matrix ran once, and each run is mostly browser and server start-up and 5 s timeouts.
 
 ## How the map decides
 
