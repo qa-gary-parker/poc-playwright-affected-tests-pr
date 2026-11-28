@@ -12,14 +12,14 @@
         "search.spec.ts › filters by name"
       ],
       "exitCode": 1,
-      "wallMs": 6878
+      "wallMs": 7206
     },
     "onlyChanged": {
       "ran": 3,
       "caught": 1,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 6161,
+      "wallMs": 8602,
       "errors": []
     },
     "affected": {
@@ -27,7 +27,7 @@
       "caught": 1,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 7163,
+      "wallMs": 6866,
       "errors": [],
       "mode": "selected",
       "fullReason": null,
@@ -48,14 +48,14 @@
         "checkout.spec.ts › refuses an empty cart"
       ],
       "exitCode": 1,
-      "wallMs": 6428
+      "wallMs": 6656
     },
     "onlyChanged": {
       "ran": 4,
       "caught": 2,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 6210,
+      "wallMs": 6466,
       "errors": []
     },
     "affected": {
@@ -63,7 +63,7 @@
       "caught": 2,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 6950,
+      "wallMs": 7180,
       "errors": [],
       "mode": "selected",
       "fullReason": null,
@@ -92,14 +92,14 @@
         "search.spec.ts › shows no results for an unknown name"
       ],
       "exitCode": 1,
-      "wallMs": 17120
+      "wallMs": 17496
     },
     "onlyChanged": {
       "ran": 10,
       "caught": 10,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 17155,
+      "wallMs": 18290,
       "errors": []
     },
     "affected": {
@@ -107,7 +107,7 @@
       "caught": 10,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 17867,
+      "wallMs": 21100,
       "errors": [],
       "mode": "full",
       "fullReason": "global_trigger",
@@ -127,7 +127,7 @@
         "checkout.spec.ts › applies a coupon"
       ],
       "exitCode": 1,
-      "wallMs": 6687
+      "wallMs": 10131
     },
     "onlyChanged": {
       "ran": 0,
@@ -136,7 +136,7 @@
         "checkout.spec.ts › applies a coupon"
       ],
       "exitCode": 0,
-      "wallMs": 736,
+      "wallMs": 2642,
       "errors": []
     },
     "affected": {
@@ -144,7 +144,7 @@
       "caught": 1,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 6953,
+      "wallMs": 9321,
       "errors": [],
       "mode": "selected",
       "fullReason": null,
@@ -165,7 +165,7 @@
         "search.spec.ts › lists every product"
       ],
       "exitCode": 1,
-      "wallMs": 6350
+      "wallMs": 9961
     },
     "onlyChanged": {
       "ran": 0,
@@ -175,7 +175,7 @@
         "search.spec.ts › lists every product"
       ],
       "exitCode": 0,
-      "wallMs": 600,
+      "wallMs": 4062,
       "errors": []
     },
     "affected": {
@@ -183,7 +183,7 @@
       "caught": 2,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 6962,
+      "wallMs": 18069,
       "errors": [],
       "mode": "selected",
       "fullReason": null,
@@ -204,7 +204,7 @@
         "checkout.spec.ts › refuses an empty cart"
       ],
       "exitCode": 1,
-      "wallMs": 6355
+      "wallMs": 8363
     },
     "onlyChanged": {
       "ran": 0,
@@ -214,7 +214,7 @@
         "checkout.spec.ts › refuses an empty cart"
       ],
       "exitCode": 0,
-      "wallMs": 639,
+      "wallMs": 1853,
       "errors": []
     },
     "affected": {
@@ -222,7 +222,7 @@
       "caught": 2,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 7041,
+      "wallMs": 10873,
       "errors": [],
       "mode": "full",
       "fullReason": "unmapped_paths",
@@ -250,7 +250,7 @@
         "smoke.spec.ts › loads without page errors"
       ],
       "exitCode": 1,
-      "wallMs": 17228
+      "wallMs": 21971
     },
     "onlyChanged": {
       "ran": 0,
@@ -267,7 +267,7 @@
         "smoke.spec.ts › loads without page errors"
       ],
       "exitCode": 0,
-      "wallMs": 763,
+      "wallMs": 2384,
       "errors": []
     },
     "affected": {
@@ -275,7 +275,7 @@
       "caught": 9,
       "missed": [],
       "exitCode": 1,
-      "wallMs": 17730,
+      "wallMs": 24291,
       "errors": [],
       "mode": "full",
       "fullReason": "global_trigger",
@@ -293,14 +293,14 @@
       "broken": 0,
       "brokenTests": [],
       "exitCode": 0,
-      "wallMs": 1629
+      "wallMs": 5146
     },
     "onlyChanged": {
       "ran": 0,
       "caught": 0,
       "missed": [],
       "exitCode": 0,
-      "wallMs": 621,
+      "wallMs": 2112,
       "errors": []
     },
     "affected": {
@@ -308,7 +308,7 @@
       "caught": 0,
       "missed": [],
       "exitCode": 0,
-      "wallMs": 1784,
+      "wallMs": 6327,
       "errors": [],
       "mode": "selected",
       "fullReason": null,

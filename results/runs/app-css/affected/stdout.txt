@@ -20,18 +20,18 @@ playwright-affected: unmapped paths:
 
 Running 12 tests using 4 workers
 
-  ✓   2 tests/cart.spec.ts:6:3 › cart › starts empty @cart (155ms)
-  ✓   3 tests/cart.spec.ts:12:3 › cart › adds one item @cart (233ms)
-  ✓   4 tests/cart.spec.ts:21:3 › cart › adds two items @cart (245ms)
-  ✓   1 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (260ms)
-  ✓   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (131ms)
-  ✓   8 tests/search.spec.ts:5:3 › search › lists every product @search (64ms)
-  ✓   9 tests/search.spec.ts:11:3 › search › filters by name @search (102ms)
-  ✓  10 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (90ms)
-  ✓  11 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (64ms)
-  ✓  12 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (63ms)
-  ✘   7 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.1s)
-  ✘   6 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.1s)
+  ✓   1 tests/cart.spec.ts:12:3 › cart › adds one item @cart (363ms)
+  ✓   3 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (399ms)
+  ✓   2 tests/cart.spec.ts:21:3 › cart › adds two items @cart (442ms)
+  ✓   4 tests/cart.spec.ts:6:3 › cart › starts empty @cart (223ms)
+  ✓   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (235ms)
+  ✓   8 tests/search.spec.ts:5:3 › search › lists every product @search (121ms)
+  ✓   9 tests/search.spec.ts:11:3 › search › filters by name @search (226ms)
+  ✓  10 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (382ms)
+  ✓  11 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (200ms)
+  ✓  12 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (233ms)
+  ✘   6 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.2s)
+  ✘   7 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.3s)
 
 
   1) tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ────────────────────────────
@@ -79,4 +79,4 @@ Running 12 tests using 4 workers
   2 failed
     tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ─────────────────────────────
     tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout ───────────────────────
-  10 passed (5.8s)
+  10 passed (7.0s)

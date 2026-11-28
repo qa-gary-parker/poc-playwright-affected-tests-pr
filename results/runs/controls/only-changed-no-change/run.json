@@ -1,0 +1,5 @@
+{
+  "control": "only-changed-no-change",
+  "command": "npx playwright test --only-changed=6f890f885a9dd2a384699baa3a24a9eb06ae65cf",
+  "exitCode": 0
+}

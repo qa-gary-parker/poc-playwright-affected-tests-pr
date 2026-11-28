@@ -125,12 +125,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 268,
+                      "duration": 291,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.239Z",
+                      "startTime": "2026-11-28T20:38:01.367Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -161,12 +161,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 344,
+                      "duration": 363,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.251Z",
+                      "startTime": "2026-11-28T20:38:01.378Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -197,12 +197,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 2,
                       "status": "passed",
-                      "duration": 370,
+                      "duration": 385,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.244Z",
+                      "startTime": "2026-11-28T20:38:01.366Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -250,12 +250,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 3,
                       "status": "passed",
-                      "duration": 363,
+                      "duration": 383,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.239Z",
+                      "startTime": "2026-11-28T20:38:01.371Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -291,7 +291,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.816Z",
+                      "startTime": "2026-11-28T20:38:01.993Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -322,12 +322,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 141,
+                      "duration": 158,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.889Z",
+                      "startTime": "2026-11-28T20:38:02.062Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -358,12 +358,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 3,
                       "status": "passed",
-                      "duration": 98,
+                      "duration": 106,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.906Z",
+                      "startTime": "2026-11-28T20:38:02.081Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -411,12 +411,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 2,
                       "status": "passed",
-                      "duration": 60,
+                      "duration": 69,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.918Z",
+                      "startTime": "2026-11-28T20:38:02.085Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -447,7 +447,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 5116,
+                      "duration": 5115,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#results li')\nExpected substring: \u001b[32m\"\u001b[7mC\u001b[27map\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mBaseball cap £12.00 Add Baseball c\u001b[27map\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('#results li') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#results li')\u001b[22m\n\u001b[2m    14 × locator resolved to <li>…</li>\u001b[22m\n\u001b[2m       - unexpected value \"Baseball cap £12.00 Add Baseball cap\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#results li')\nExpected substring: \u001b[32m\"\u001b[7mC\u001b[27map\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mBaseball cap £12.00 Add Baseball c\u001b[27map\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('#results li') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#results li')\u001b[22m\n\u001b[2m    14 × locator resolved to <li>…</li>\u001b[22m\n\u001b[2m       - unexpected value \"Baseball cap £12.00 Add Baseball cap\"\u001b[22m\n\n    at ./tests/search.spec.ts:16:32",
@@ -471,7 +471,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.957Z",
+                      "startTime": "2026-11-28T20:38:02.136Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -513,12 +513,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 2,
                       "status": "passed",
-                      "duration": 96,
+                      "duration": 117,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:39.983Z",
+                      "startTime": "2026-11-28T20:38:02.160Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -566,12 +566,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 3,
                       "status": "passed",
-                      "duration": 76,
+                      "duration": 74,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:40.016Z",
+                      "startTime": "2026-11-28T20:38:02.197Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -602,12 +602,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 62,
+                      "duration": 72,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:40.039Z",
+                      "startTime": "2026-11-28T20:38:02.230Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -627,8 +627,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-28T20:31:38.872Z",
-    "duration": 6235.312,
+    "startTime": "2026-11-28T20:38:00.967Z",
+    "duration": 6678.11,
     "expected": 11,
     "skipped": 0,
     "unexpected": 1,

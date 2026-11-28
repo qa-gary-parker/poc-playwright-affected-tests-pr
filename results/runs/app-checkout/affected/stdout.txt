@@ -18,12 +18,12 @@ playwright-affected: selected (?:^|\s)(?:@checkout|@smoke)(?=\s|$) (6/12 tests)
 
 Running 6 tests using 4 workers
 
-  ✓  4 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (183ms)
-  ✓  3 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (224ms)
-  ✓  2 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (226ms)
-  ✓  5 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (62ms)
-  ✓  6 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (58ms)
-  ✘  1 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (5.2s)
+  ✓  1 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (259ms)
+  ✓  2 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (333ms)
+  ✓  4 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (285ms)
+  ✓  5 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (135ms)
+  ✓  6 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (132ms)
+  ✘  3 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (5.3s)
 
 
   1) tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout ───────────────────────────
@@ -55,4 +55,4 @@ Running 6 tests using 4 workers
 
   1 failed
     tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout ────────────────────────────
-  5 passed (5.8s)
+  5 passed (6.4s)

@@ -2,5 +2,5 @@
   "scenario": "config",
   "variant": "affected",
   "exitCode": 1,
-  "wallMs": 17730
+  "wallMs": 24291
 }

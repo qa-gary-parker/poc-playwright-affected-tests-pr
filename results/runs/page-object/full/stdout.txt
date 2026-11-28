@@ -1,18 +1,18 @@
 
 Running 12 tests using 4 workers
 
-  ✓   3 tests/cart.spec.ts:6:3 › cart › starts empty @cart (159ms)
-  ✓   4 tests/cart.spec.ts:12:3 › cart › adds one item @cart (247ms)
-  ✓   1 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (261ms)
-  ✓   2 tests/cart.spec.ts:21:3 › cart › adds two items @cart (265ms)
-  ✓   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (135ms)
-  ✓   8 tests/search.spec.ts:5:3 › search › lists every product @search (64ms)
-  ✓   9 tests/search.spec.ts:11:3 › search › filters by name @search (116ms)
-  ✓  10 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (105ms)
-  ✓  12 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (61ms)
-  ✓  11 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (78ms)
-  ✘   7 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.1s)
-  ✘   6 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.2s)
+  ✓   2 tests/cart.spec.ts:6:3 › cart › starts empty @cart (142ms)
+  ✓   4 tests/cart.spec.ts:12:3 › cart › adds one item @cart (217ms)
+  ✓   3 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (244ms)
+  ✓   1 tests/cart.spec.ts:21:3 › cart › adds two items @cart (247ms)
+  ✓   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (124ms)
+  ✓   8 tests/search.spec.ts:5:3 › search › lists every product @search (69ms)
+  ✓   9 tests/search.spec.ts:11:3 › search › filters by name @search (105ms)
+  ✓  10 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (100ms)
+  ✓  11 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (57ms)
+  ✓  12 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (55ms)
+  ✘   6 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.3s)
+  ✘   7 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.3s)
 
 
   1) tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ────────────────────────────
@@ -68,4 +68,4 @@ Running 12 tests using 4 workers
   2 failed
     tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ─────────────────────────────
     tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout ───────────────────────
-  10 passed (6.0s)
+  10 passed (6.1s)

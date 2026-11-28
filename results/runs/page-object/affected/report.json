@@ -127,12 +127,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 244,
+                      "duration": 270,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:12.685Z",
+                      "startTime": "2026-11-28T20:38:38.176Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -163,12 +163,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 208,
+                      "duration": 239,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:12.686Z",
+                      "startTime": "2026-11-28T20:38:38.181Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -199,7 +199,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 2,
                       "status": "failed",
-                      "duration": 5238,
+                      "duration": 5269,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#confirm')\nExpected: \u001b[32m\"Order placed: 1 items\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#confirm') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#confirm')\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#confirm')\nExpected: \u001b[32m\"Order placed: 1 items\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#confirm') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#confirm')\u001b[22m\n\n    at ./tests/checkout.spec.ts:30:41",
@@ -223,7 +223,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:12.687Z",
+                      "startTime": "2026-11-28T20:38:38.177Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -265,7 +265,7 @@
                       "workerIndex": 3,
                       "parallelIndex": 3,
                       "status": "failed",
-                      "duration": 5209,
+                      "duration": 5197,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#confirm')\nExpected: \u001b[32m\"Your cart is empty\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#confirm') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#confirm')\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#confirm')\nExpected: \u001b[32m\"Your cart is empty\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#confirm') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#confirm')\u001b[22m\n\n    at ./tests/checkout.spec.ts:37:41",
@@ -289,7 +289,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:12.688Z",
+                      "startTime": "2026-11-28T20:38:38.177Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -348,12 +348,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 61,
+                      "duration": 60,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:13.046Z",
+                      "startTime": "2026-11-28T20:38:38.577Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -384,12 +384,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 62,
+                      "duration": 58,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:13.075Z",
+                      "startTime": "2026-11-28T20:38:38.609Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -409,8 +409,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-28T20:32:12.368Z",
-    "duration": 5732.652999999999,
+    "startTime": "2026-11-28T20:38:37.839Z",
+    "duration": 5794.888,
     "expected": 4,
     "skipped": 0,
     "unexpected": 2,

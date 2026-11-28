@@ -4,7 +4,7 @@
       "~/.nvm/versions/node/v24.14.1/bin/node",
       "./node_modules/.bin/playwright",
       "test",
-      "--only-changed=0737ae5c783dd6976d3b8aa07b1ba1145211656c",
+      "--only-changed=6f890f885a9dd2a384699baa3a24a9eb06ae65cf",
       "--reporter=list,json"
     ],
     "configFile": "./playwright.config.ts",
@@ -126,12 +126,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 98,
+                      "duration": 209,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:45.922Z",
+                      "startTime": "2026-11-28T20:38:10.803Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -162,7 +162,7 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "failed",
-                      "duration": 5176,
+                      "duration": 5287,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#results li')\nExpected substring: \u001b[32m\"\u001b[7mC\u001b[27map\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mBaseball cap £12.00 Add Baseball c\u001b[27map\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('#results li') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#results li')\u001b[22m\n\u001b[2m    14 × locator resolved to <li>…</li>\u001b[22m\n\u001b[2m       - unexpected value \"Baseball cap £12.00 Add Baseball cap\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#results li')\nExpected substring: \u001b[32m\"\u001b[7mC\u001b[27map\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mBaseball cap £12.00 Add Baseball c\u001b[27map\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('#results li') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#results li')\u001b[22m\n\u001b[2m    14 × locator resolved to <li>…</li>\u001b[22m\n\u001b[2m       - unexpected value \"Baseball cap £12.00 Add Baseball cap\"\u001b[22m\n\n    at ./tests/search.spec.ts:16:32",
@@ -186,7 +186,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:45.922Z",
+                      "startTime": "2026-11-28T20:38:10.659Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -228,12 +228,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 2,
                       "status": "passed",
-                      "duration": 149,
+                      "duration": 282,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:31:45.923Z",
+                      "startTime": "2026-11-28T20:38:10.709Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -253,8 +253,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-28T20:31:45.572Z",
-    "duration": 5696.192999999999,
+    "startTime": "2026-11-28T20:38:09.497Z",
+    "duration": 6773.289,
     "expected": 2,
     "skipped": 0,
     "unexpected": 1,

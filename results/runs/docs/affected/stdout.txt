@@ -18,7 +18,7 @@ playwright-affected: selected (?:^|\s)(?:@smoke)(?=\s|$) (2/12 tests)
 
 Running 2 tests using 2 workers
 
-  ✓  1 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (86ms)
-  ✓  2 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (86ms)
+  ✓  1 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (348ms)
+  ✓  2 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (310ms)
 
-  2 passed (539ms)
+  2 passed (2.4s)

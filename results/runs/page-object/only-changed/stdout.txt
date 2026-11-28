@@ -1,10 +1,10 @@
 
 Running 4 tests using 4 workers
 
-  ✓  2 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (221ms)
-  ✓  3 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (222ms)
-  ✘  4 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.2s)
-  ✘  1 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.2s)
+  ✓  4 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (307ms)
+  ✓  2 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (331ms)
+  ✘  3 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.3s)
+  ✘  1 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.3s)
 
 
   1) tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ────────────────────────────
@@ -60,4 +60,4 @@ Running 4 tests using 4 workers
   2 failed
     tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ─────────────────────────────
     tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout ───────────────────────
-  2 passed (5.8s)
+  2 passed (6.0s)

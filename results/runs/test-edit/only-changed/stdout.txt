@@ -1,9 +1,9 @@
 
 Running 3 tests using 3 workers
 
-  ✓  2 tests/search.spec.ts:5:3 › search › lists every product @search (98ms)
-  ✓  3 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (149ms)
-  ✘  1 tests/search.spec.ts:11:3 › search › filters by name @search (5.2s)
+  ✓  3 tests/search.spec.ts:5:3 › search › lists every product @search (209ms)
+  ✓  2 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (282ms)
+  ✘  1 tests/search.spec.ts:11:3 › search › filters by name @search (5.3s)
 
 
   1) tests/search.spec.ts:11:3 › search › filters by name @search ──────────────────────────────────
@@ -35,4 +35,4 @@ Running 3 tests using 3 workers
 
   1 failed
     tests/search.spec.ts:11:3 › search › filters by name @search ───────────────────────────────────
-  2 passed (5.7s)
+  2 passed (6.8s)

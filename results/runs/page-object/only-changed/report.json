@@ -4,7 +4,7 @@
       "~/.nvm/versions/node/v24.14.1/bin/node",
       "./node_modules/.bin/playwright",
       "test",
-      "--only-changed=0737ae5c783dd6976d3b8aa07b1ba1145211656c",
+      "--only-changed=6f890f885a9dd2a384699baa3a24a9eb06ae65cf",
       "--reporter=list,json"
     ],
     "configFile": "./playwright.config.ts",
@@ -126,12 +126,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 222,
+                      "duration": 331,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:05.750Z",
+                      "startTime": "2026-11-28T20:38:30.860Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -162,12 +162,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 221,
+                      "duration": 307,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:05.749Z",
+                      "startTime": "2026-11-28T20:38:30.868Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -198,7 +198,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 2,
                       "status": "failed",
-                      "duration": 5222,
+                      "duration": 5319,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#confirm')\nExpected: \u001b[32m\"Order placed: 1 items\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#confirm') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#confirm')\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#confirm')\nExpected: \u001b[32m\"Order placed: 1 items\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#confirm') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#confirm')\u001b[22m\n\n    at ./tests/checkout.spec.ts:30:41",
@@ -222,7 +222,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:05.749Z",
+                      "startTime": "2026-11-28T20:38:30.854Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -264,7 +264,7 @@
                       "workerIndex": 3,
                       "parallelIndex": 3,
                       "status": "failed",
-                      "duration": 5192,
+                      "duration": 5298,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#confirm')\nExpected: \u001b[32m\"Your cart is empty\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#confirm') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#confirm')\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#confirm')\nExpected: \u001b[32m\"Your cart is empty\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#confirm') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#confirm')\u001b[22m\n\n    at ./tests/checkout.spec.ts:37:41",
@@ -288,7 +288,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:05.755Z",
+                      "startTime": "2026-11-28T20:38:30.861Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -319,8 +319,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-28T20:32:05.386Z",
-    "duration": 5764.397,
+    "startTime": "2026-11-28T20:38:30.457Z",
+    "duration": 5992.1720000000005,
     "expected": 2,
     "skipped": 0,
     "unexpected": 2,

@@ -1,16 +1,16 @@
 
 Running 10 tests using 4 workers
 
-  ✘   4 tests/cart.spec.ts:6:3 › cart › starts empty @cart (5.1s)
-  ✘   3 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (5.1s)
-  ✘   2 tests/cart.spec.ts:12:3 › cart › adds one item @cart (5.1s)
-  ✘   1 tests/cart.spec.ts:21:3 › cart › adds two items @cart (5.1s)
-  ✘   5 tests/search.spec.ts:5:3 › search › lists every product @search (5.1s)
-  ✘   8 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.1s)
-  ✘   7 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.1s)
-  ✘   6 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (5.1s)
-  ✘  10 tests/search.spec.ts:11:3 › search › filters by name @search (5.1s)
-  ✘   9 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (5.1s)
+  ✘   1 tests/cart.spec.ts:12:3 › cart › adds one item @cart (5.1s)
+  ✘   2 tests/cart.spec.ts:6:3 › cart › starts empty @cart (5.2s)
+  ✘   3 tests/cart.spec.ts:21:3 › cart › adds two items @cart (5.1s)
+  ✘   4 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (5.1s)
+  ✘   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (5.1s)
+  ✘   6 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.1s)
+  ✘   7 tests/search.spec.ts:5:3 › search › lists every product @search (5.4s)
+  ✘   8 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.3s)
+  ✘   9 tests/search.spec.ts:11:3 › search › filters by name @search (5.1s)
+  ✘  10 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (5.1s)
 
 
   1) tests/cart.spec.ts:6:3 › cart › starts empty @cart ────────────────────────────────────────────

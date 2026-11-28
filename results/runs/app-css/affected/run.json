@@ -2,5 +2,5 @@
   "scenario": "app-css",
   "variant": "affected",
   "exitCode": 1,
-  "wallMs": 7041
+  "wallMs": 10873
 }

@@ -125,7 +125,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 5106,
+                      "duration": 5146,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#cart-count')\nExpected: \u001b[32m\"0\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#cart-count') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#cart-count')\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#cart-count')\nExpected: \u001b[32m\"0\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#cart-count') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#cart-count')\u001b[22m\n\n    at ./tests/cart.spec.ts:9:30",
@@ -149,7 +149,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:54.131Z",
+                      "startTime": "2026-11-28T20:39:21.341Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -191,7 +191,7 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "failed",
-                      "duration": 5114,
+                      "duration": 5154,
                       "error": {
                         "message": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Coffee mug' })\u001b[22m\n",
                         "stack": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Coffee mug' })\u001b[22m\n\n    at SearchPage.add (./tests/pages/search-page.ts:12:66)\n    at ./tests/cart.spec.ts:16:16",
@@ -215,7 +215,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:54.137Z",
+                      "startTime": "2026-11-28T20:39:21.341Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -257,7 +257,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 2,
                       "status": "failed",
-                      "duration": 5115,
+                      "duration": 5176,
                       "error": {
                         "message": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Coffee mug' })\u001b[22m\n",
                         "stack": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Coffee mug' })\u001b[22m\n\n    at SearchPage.add (./tests/pages/search-page.ts:12:66)\n    at ./tests/cart.spec.ts:25:16",
@@ -281,7 +281,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:54.131Z",
+                      "startTime": "2026-11-28T20:39:21.341Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -340,7 +340,7 @@
                       "workerIndex": 3,
                       "parallelIndex": 3,
                       "status": "failed",
-                      "duration": 5119,
+                      "duration": 5142,
                       "error": {
                         "message": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Coffee mug' })\u001b[22m\n",
                         "stack": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Coffee mug' })\u001b[22m\n\n    at SearchPage.add (./tests/pages/search-page.ts:12:66)\n    at ./tests/checkout.spec.ts:10:16",
@@ -364,7 +364,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:54.141Z",
+                      "startTime": "2026-11-28T20:39:21.347Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -406,7 +406,7 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 5086,
+                      "duration": 5161,
                       "error": {
                         "message": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Fountain pen' })\u001b[22m\n",
                         "stack": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Fountain pen' })\u001b[22m\n\n    at SearchPage.add (./tests/pages/search-page.ts:12:66)\n    at ./tests/checkout.spec.ts:19:16",
@@ -430,7 +430,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:59.608Z",
+                      "startTime": "2026-11-28T20:39:27.509Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -469,10 +469,10 @@
                   "projectName": "",
                   "results": [
                     {
-                      "workerIndex": 5,
-                      "parallelIndex": 1,
+                      "workerIndex": 7,
+                      "parallelIndex": 3,
                       "status": "failed",
-                      "duration": 5093,
+                      "duration": 5167,
                       "error": {
                         "message": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Baseball cap' })\u001b[22m\n",
                         "stack": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Add Baseball cap' })\u001b[22m\n\n    at SearchPage.add (./tests/pages/search-page.ts:12:66)\n    at ./tests/checkout.spec.ts:28:16",
@@ -496,7 +496,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:59.614Z",
+                      "startTime": "2026-11-28T20:39:27.694Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -535,10 +535,10 @@
                   "projectName": "",
                   "results": [
                     {
-                      "workerIndex": 6,
-                      "parallelIndex": 2,
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
                       "status": "failed",
-                      "duration": 5088,
+                      "duration": 5212,
                       "error": {
                         "message": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Place order' })\u001b[22m\n",
                         "stack": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Place order' })\u001b[22m\n\n    at CheckoutPage.placeOrder (./tests/pages/checkout-page.ts:12:66)\n    at ./tests/checkout.spec.ts:36:20",
@@ -562,7 +562,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:59.608Z",
+                      "startTime": "2026-11-28T20:39:27.497Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -618,10 +618,10 @@
                   "projectName": "",
                   "results": [
                     {
-                      "workerIndex": 7,
-                      "parallelIndex": 3,
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
                       "status": "failed",
-                      "duration": 5083,
+                      "duration": 5178,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#results li')\nExpected: \u001b[32m4\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('#results li') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#results li')\u001b[22m\n\u001b[2m    14 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('#results li')\nExpected: \u001b[32m4\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('#results li') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#results li')\u001b[22m\n\u001b[2m    14 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n    at ./tests/search.spec.ts:8:32",
@@ -645,7 +645,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:32:59.620Z",
+                      "startTime": "2026-11-28T20:39:27.386Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -685,9 +685,9 @@
                   "results": [
                     {
                       "workerIndex": 8,
-                      "parallelIndex": 3,
+                      "parallelIndex": 2,
                       "status": "failed",
-                      "duration": 5106,
+                      "duration": 5287,
                       "error": {
                         "message": "TimeoutError: locator.fill: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Search products')\u001b[22m\n",
                         "stack": "TimeoutError: locator.fill: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Search products')\u001b[22m\n\n    at SearchPage.search (./tests/pages/search-page.ts:7:51)\n    at ./tests/search.spec.ts:14:16",
@@ -711,7 +711,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:33:05.031Z",
+                      "startTime": "2026-11-28T20:39:34.064Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -753,7 +753,7 @@
                       "workerIndex": 9,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 5100,
+                      "duration": 5192,
                       "error": {
                         "message": "TimeoutError: locator.fill: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Search products')\u001b[22m\n",
                         "stack": "TimeoutError: locator.fill: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Search products')\u001b[22m\n\n    at SearchPage.search (./tests/pages/search-page.ts:7:51)\n    at ./tests/search.spec.ts:22:16",
@@ -777,7 +777,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:33:05.031Z",
+                      "startTime": "2026-11-28T20:39:34.544Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -834,14 +834,14 @@
                   "results": [
                     {
                       "workerIndex": 10,
-                      "parallelIndex": 2,
+                      "parallelIndex": 3,
                       "status": "passed",
-                      "duration": 120,
+                      "duration": 297,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:33:05.033Z",
+                      "startTime": "2026-11-28T20:39:34.605Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -872,12 +872,12 @@
                       "workerIndex": 11,
                       "parallelIndex": 1,
                       "status": "passed",
-                      "duration": 119,
+                      "duration": 305,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-28T20:33:05.045Z",
+                      "startTime": "2026-11-28T20:39:34.383Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -897,8 +897,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-28T20:32:53.812Z",
-    "duration": 16503.478,
+    "startTime": "2026-11-28T20:39:20.994Z",
+    "duration": 19764.817,
     "expected": 2,
     "skipped": 0,
     "unexpected": 10,

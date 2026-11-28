@@ -19,17 +19,17 @@ playwright-affected: full suite: global_trigger (12/12 tests)
 Running 12 tests using 4 workers
 
   ✘   2 tests/cart.spec.ts:6:3 › cart › starts empty @cart (5.1s)
-  ✘   3 tests/cart.spec.ts:12:3 › cart › adds one item @cart (5.1s)
-  ✘   1 tests/cart.spec.ts:21:3 › cart › adds two items @cart (5.1s)
   ✘   4 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (5.1s)
-  ✘   8 tests/search.spec.ts:5:3 › search › lists every product @search (5.1s)
-  ✘   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (5.1s)
-  ✘   6 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.1s)
-  ✘   7 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.1s)
-  ✓  11 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (120ms)
-  ✓  12 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (119ms)
-  ✘   9 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (5.1s)
-  ✘  10 tests/search.spec.ts:11:3 › search › filters by name @search (5.1s)
+  ✘   3 tests/cart.spec.ts:12:3 › cart › adds one item @cart (5.2s)
+  ✘   1 tests/cart.spec.ts:21:3 › cart › adds two items @cart (5.2s)
+  ✘   5 tests/search.spec.ts:5:3 › search › lists every product @search (5.2s)
+  ✘   7 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (5.2s)
+  ✘   8 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.2s)
+  ✘   6 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.2s)
+  ✓  10 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (305ms)
+  ✓  12 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (297ms)
+  ✘   9 tests/search.spec.ts:11:3 › search › filters by name @search (5.3s)
+  ✘  11 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (5.2s)
 
 
   1) tests/cart.spec.ts:6:3 › cart › starts empty @cart ────────────────────────────────────────────
@@ -263,4 +263,4 @@ Running 12 tests using 4 workers
     tests/search.spec.ts:5:3 › search › lists every product @search ────────────────────────────────
     tests/search.spec.ts:11:3 › search › filters by name @search ───────────────────────────────────
     tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search ──────────────
-  2 passed (16.5s)
+  2 passed (19.8s)

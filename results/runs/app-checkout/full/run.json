@@ -2,5 +2,5 @@
   "scenario": "app-checkout",
   "variant": "full",
   "exitCode": 1,
-  "wallMs": 6687
+  "wallMs": 10131
 }

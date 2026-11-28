@@ -18,11 +18,11 @@ playwright-affected: selected (?:^|\s)(?:@smoke)(?=\s|$)|(?:^|\s)(?:search\.spec
 
 Running 5 tests using 4 workers
 
-  ✓  1 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (144ms)
-  ✓  4 tests/search.spec.ts:5:3 › search › lists every product @search (143ms)
-  ✓  2 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (200ms)
+  ✓  4 tests/search.spec.ts:5:3 › search › lists every product @search (125ms)
+  ✓  3 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (125ms)
+  ✓  1 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (180ms)
   ✓  5 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (61ms)
-  ✘  3 tests/search.spec.ts:11:3 › search › filters by name @search (5.2s)
+  ✘  2 tests/search.spec.ts:11:3 › search › filters by name @search (5.2s)
 
 
   1) tests/search.spec.ts:11:3 › search › filters by name @search ──────────────────────────────────
@@ -54,4 +54,4 @@ Running 5 tests using 4 workers
 
   1 failed
     tests/search.spec.ts:11:3 › search › filters by name @search ───────────────────────────────────
-  4 passed (5.9s)
+  4 passed (5.7s)

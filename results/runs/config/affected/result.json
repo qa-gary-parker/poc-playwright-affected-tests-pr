@@ -1,6 +1,6 @@
 {
-  "base_ref": "0737ae5c783dd6976d3b8aa07b1ba1145211656c",
-  "head_sha": "04f2925e87724ec435bfaa3d32f9a1be51b49b24",
+  "base_ref": "6f890f885a9dd2a384699baa3a24a9eb06ae65cf",
+  "head_sha": "1c61117c73f50beb9c4ddb44ff586010f45a4838",
   "changed_files": [
     "playwright.config.ts"
   ],
