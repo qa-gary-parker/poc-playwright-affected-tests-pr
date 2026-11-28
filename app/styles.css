@@ -1,0 +1,3 @@
+body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; }
+section { border-top: 1px solid #ccc; padding: 1rem 0; }
+button { cursor: pointer; }

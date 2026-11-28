@@ -1,0 +1,32 @@
+version: 1
+
+test_dir: tests
+
+always_run_tags: ["@smoke"]
+
+full_run_triggers:
+  - package-lock.json
+  - playwright.config.ts
+  - e2e-map.yml
+  - tests/pages/base-page.ts
+  - app/server.mjs
+  - app/index.html
+  - .github/workflows/**
+
+ignore_paths:
+  - "**/*.md"
+  - scenarios/**
+  - scripts/**
+  - results/**
+  - video/**
+
+mappings:
+  # cart and checkout tests add items through the search page
+  - paths: ["app/search.js", "tests/pages/search-page.ts"]
+    tags: ["@search", "@cart", "@checkout"]
+  - paths: ["app/cart.js", "tests/pages/cart-page.ts"]
+    tags: ["@cart", "@checkout"]
+  - paths: ["app/checkout.js", "tests/pages/checkout-page.ts"]
+    tags: ["@checkout"]
+
+unmapped_behavior: full
