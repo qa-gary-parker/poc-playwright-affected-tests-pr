@@ -1,0 +1,38 @@
+
+Running 3 tests using 3 workers
+
+  ✓  2 tests/search.spec.ts:5:3 › search › lists every product @search (98ms)
+  ✓  3 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (149ms)
+  ✘  1 tests/search.spec.ts:11:3 › search › filters by name @search (5.2s)
+
+
+  1) tests/search.spec.ts:11:3 › search › filters by name @search ──────────────────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('#results li')
+    Expected substring: "Cap"
+    Received string:    "Baseball cap £12.00 Add Baseball cap"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('#results li') with timeout 5000ms
+      - waiting for locator('#results li')
+        14 × locator resolved to <li>…</li>
+           - unexpected value "Baseball cap £12.00 Add Baseball cap"
+
+
+      14 |     await shop.search('cap');
+      15 |     await expect(shop.results).toHaveCount(1);
+    > 16 |     await expect(shop.results).toContainText('Cap');
+         |                                ^
+      17 |   });
+      18 |
+      19 |   test('shows no results for an unknown name', async ({ page }) => {
+        at ./tests/search.spec.ts:16:32
+
+    Error Context: test-results/search-search-filters-by-name/error-context.md
+
+  1 failed
+    tests/search.spec.ts:11:3 › search › filters by name @search ───────────────────────────────────
+  2 passed (5.7s)

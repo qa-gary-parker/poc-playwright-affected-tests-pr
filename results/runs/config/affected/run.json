@@ -1,0 +1,6 @@
+{
+  "scenario": "config",
+  "variant": "affected",
+  "exitCode": 1,
+  "wallMs": 17730
+}

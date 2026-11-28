@@ -1,0 +1,47 @@
+
+Running 12 tests using 4 workers
+
+  ✓   3 tests/cart.spec.ts:6:3 › cart › starts empty @cart (174ms)
+  ✓   2 tests/cart.spec.ts:12:3 › cart › adds one item @cart (247ms)
+  ✓   4 tests/cart.spec.ts:21:3 › cart › adds two items @cart (272ms)
+  ✓   1 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (281ms)
+  ✓   8 tests/search.spec.ts:5:3 › search › lists every product @search (69ms)
+  ✓   7 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (103ms)
+  ✓   6 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (140ms)
+  ✓   9 tests/search.spec.ts:11:3 › search › filters by name @search (105ms)
+  ✓  11 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (69ms)
+  ✓  10 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (106ms)
+  ✓  12 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (59ms)
+  ✘   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (5.1s)
+
+
+  1) tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout ───────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#total')
+    Expected: "£21.60"
+    Received: "£23.90"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#total') with timeout 5000ms
+      - waiting for locator('#total')
+        14 × locator resolved to <span id="total">£23.90</span>
+           - unexpected value "£23.90"
+
+
+      19 |     await shop.add('Fountain pen');
+      20 |     await checkout.applyCoupon('SAVE10');
+    > 21 |     await expect(checkout.total).toHaveText('£21.60');
+         |                                  ^
+      22 |   });
+      23 |
+      24 |   test('places an order', async ({ page }) => {
+        at ./tests/checkout.spec.ts:21:34
+
+    Error Context: test-results/checkout-checkout-applies-a-coupon/error-context.md
+
+  1 failed
+    tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout ────────────────────────────
+  11 passed (6.0s)

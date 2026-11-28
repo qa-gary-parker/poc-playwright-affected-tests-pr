@@ -1,0 +1,318 @@
+[
+  {
+    "scenario": "test-edit",
+    "change": "A spec edit with a wrong expectation",
+    "files": [
+      "tests/search.spec.ts"
+    ],
+    "full": {
+      "ran": 12,
+      "broken": 1,
+      "brokenTests": [
+        "search.spec.ts › filters by name"
+      ],
+      "exitCode": 1,
+      "wallMs": 6878
+    },
+    "onlyChanged": {
+      "ran": 3,
+      "caught": 1,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 6161,
+      "errors": []
+    },
+    "affected": {
+      "ran": 5,
+      "caught": 1,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 7163,
+      "errors": [],
+      "mode": "selected",
+      "fullReason": null,
+      "grep": "(?:^|\\s)(?:@smoke)(?=\\s|$)|(?:^|\\s)(?:search\\.spec\\.ts)"
+    }
+  },
+  {
+    "scenario": "page-object",
+    "change": "A page object with a wrong locator",
+    "files": [
+      "tests/pages/checkout-page.ts"
+    ],
+    "full": {
+      "ran": 12,
+      "broken": 2,
+      "brokenTests": [
+        "checkout.spec.ts › places an order",
+        "checkout.spec.ts › refuses an empty cart"
+      ],
+      "exitCode": 1,
+      "wallMs": 6428
+    },
+    "onlyChanged": {
+      "ran": 4,
+      "caught": 2,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 6210,
+      "errors": []
+    },
+    "affected": {
+      "ran": 6,
+      "caught": 2,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 6950,
+      "errors": [],
+      "mode": "selected",
+      "fullReason": null,
+      "grep": "(?:^|\\s)(?:@checkout|@smoke)(?=\\s|$)"
+    }
+  },
+  {
+    "scenario": "base-page",
+    "change": "The base page every page object extends opens the wrong URL",
+    "files": [
+      "tests/pages/base-page.ts"
+    ],
+    "full": {
+      "ran": 12,
+      "broken": 10,
+      "brokenTests": [
+        "cart.spec.ts › starts empty",
+        "cart.spec.ts › adds one item",
+        "cart.spec.ts › adds two items",
+        "checkout.spec.ts › totals two items",
+        "checkout.spec.ts › applies a coupon",
+        "checkout.spec.ts › places an order",
+        "checkout.spec.ts › refuses an empty cart",
+        "search.spec.ts › lists every product",
+        "search.spec.ts › filters by name",
+        "search.spec.ts › shows no results for an unknown name"
+      ],
+      "exitCode": 1,
+      "wallMs": 17120
+    },
+    "onlyChanged": {
+      "ran": 10,
+      "caught": 10,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 17155,
+      "errors": []
+    },
+    "affected": {
+      "ran": 12,
+      "caught": 10,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 17867,
+      "errors": [],
+      "mode": "full",
+      "fullReason": "global_trigger",
+      "grep": null
+    }
+  },
+  {
+    "scenario": "app-checkout",
+    "change": "Checkout code takes the coupon off as pounds, not percent",
+    "files": [
+      "app/checkout.js"
+    ],
+    "full": {
+      "ran": 12,
+      "broken": 1,
+      "brokenTests": [
+        "checkout.spec.ts › applies a coupon"
+      ],
+      "exitCode": 1,
+      "wallMs": 6687
+    },
+    "onlyChanged": {
+      "ran": 0,
+      "caught": 0,
+      "missed": [
+        "checkout.spec.ts › applies a coupon"
+      ],
+      "exitCode": 0,
+      "wallMs": 736,
+      "errors": []
+    },
+    "affected": {
+      "ran": 6,
+      "caught": 1,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 6953,
+      "errors": [],
+      "mode": "selected",
+      "fullReason": null,
+      "grep": "(?:^|\\s)(?:@checkout|@smoke)(?=\\s|$)"
+    }
+  },
+  {
+    "scenario": "app-search",
+    "change": "Search code shows only the first 3 products",
+    "files": [
+      "app/search.js"
+    ],
+    "full": {
+      "ran": 12,
+      "broken": 2,
+      "brokenTests": [
+        "checkout.spec.ts › applies a coupon",
+        "search.spec.ts › lists every product"
+      ],
+      "exitCode": 1,
+      "wallMs": 6350
+    },
+    "onlyChanged": {
+      "ran": 0,
+      "caught": 0,
+      "missed": [
+        "checkout.spec.ts › applies a coupon",
+        "search.spec.ts › lists every product"
+      ],
+      "exitCode": 0,
+      "wallMs": 600,
+      "errors": []
+    },
+    "affected": {
+      "ran": 12,
+      "caught": 2,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 6962,
+      "errors": [],
+      "mode": "selected",
+      "fullReason": null,
+      "grep": "(?:^|\\s)(?:@cart|@checkout|@search|@smoke)(?=\\s|$)"
+    }
+  },
+  {
+    "scenario": "app-css",
+    "change": "A stylesheet rule hides the Place order button",
+    "files": [
+      "app/styles.css"
+    ],
+    "full": {
+      "ran": 12,
+      "broken": 2,
+      "brokenTests": [
+        "checkout.spec.ts › places an order",
+        "checkout.spec.ts › refuses an empty cart"
+      ],
+      "exitCode": 1,
+      "wallMs": 6355
+    },
+    "onlyChanged": {
+      "ran": 0,
+      "caught": 0,
+      "missed": [
+        "checkout.spec.ts › places an order",
+        "checkout.spec.ts › refuses an empty cart"
+      ],
+      "exitCode": 0,
+      "wallMs": 639,
+      "errors": []
+    },
+    "affected": {
+      "ran": 12,
+      "caught": 2,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 7041,
+      "errors": [],
+      "mode": "full",
+      "fullReason": "unmapped_paths",
+      "grep": null
+    }
+  },
+  {
+    "scenario": "config",
+    "change": "The Playwright config turns off JavaScript for every test",
+    "files": [
+      "playwright.config.ts"
+    ],
+    "full": {
+      "ran": 12,
+      "broken": 9,
+      "brokenTests": [
+        "cart.spec.ts › adds one item",
+        "cart.spec.ts › adds two items",
+        "checkout.spec.ts › totals two items",
+        "checkout.spec.ts › applies a coupon",
+        "checkout.spec.ts › places an order",
+        "checkout.spec.ts › refuses an empty cart",
+        "search.spec.ts › lists every product",
+        "search.spec.ts › filters by name",
+        "smoke.spec.ts › loads without page errors"
+      ],
+      "exitCode": 1,
+      "wallMs": 17228
+    },
+    "onlyChanged": {
+      "ran": 0,
+      "caught": 0,
+      "missed": [
+        "cart.spec.ts › adds one item",
+        "cart.spec.ts › adds two items",
+        "checkout.spec.ts › totals two items",
+        "checkout.spec.ts › applies a coupon",
+        "checkout.spec.ts › places an order",
+        "checkout.spec.ts › refuses an empty cart",
+        "search.spec.ts › lists every product",
+        "search.spec.ts › filters by name",
+        "smoke.spec.ts › loads without page errors"
+      ],
+      "exitCode": 0,
+      "wallMs": 763,
+      "errors": []
+    },
+    "affected": {
+      "ran": 12,
+      "caught": 9,
+      "missed": [],
+      "exitCode": 1,
+      "wallMs": 17730,
+      "errors": [],
+      "mode": "full",
+      "fullReason": "global_trigger",
+      "grep": null
+    }
+  },
+  {
+    "scenario": "docs",
+    "change": "A README edit only",
+    "files": [
+      "README.md"
+    ],
+    "full": {
+      "ran": 12,
+      "broken": 0,
+      "brokenTests": [],
+      "exitCode": 0,
+      "wallMs": 1629
+    },
+    "onlyChanged": {
+      "ran": 0,
+      "caught": 0,
+      "missed": [],
+      "exitCode": 0,
+      "wallMs": 621,
+      "errors": []
+    },
+    "affected": {
+      "ran": 2,
+      "caught": 0,
+      "missed": [],
+      "exitCode": 0,
+      "wallMs": 1784,
+      "errors": [],
+      "mode": "selected",
+      "fullReason": null,
+      "grep": "(?:^|\\s)(?:@smoke)(?=\\s|$)"
+    }
+  }
+]

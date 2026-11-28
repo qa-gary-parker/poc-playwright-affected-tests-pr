@@ -1,0 +1,6 @@
+{
+  "scenario": "app-search",
+  "variant": "affected",
+  "exitCode": 1,
+  "wallMs": 6962
+}

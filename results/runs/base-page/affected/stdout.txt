@@ -1,0 +1,266 @@
+Listing tests:
+  cart.spec.ts:6:3 › cart › starts empty
+  cart.spec.ts:12:3 › cart › adds one item
+  cart.spec.ts:21:3 › cart › adds two items
+  checkout.spec.ts:6:3 › checkout › totals two items
+  checkout.spec.ts:15:3 › checkout › applies a coupon
+  checkout.spec.ts:24:3 › checkout › places an order
+  checkout.spec.ts:33:3 › checkout › refuses an empty cart
+  search.spec.ts:5:3 › search › lists every product
+  search.spec.ts:11:3 › search › filters by name
+  search.spec.ts:19:3 › search › shows no results for an unknown name
+  smoke.spec.ts:4:3 › smoke › shows the shop heading
+  smoke.spec.ts:9:3 › smoke › loads without page errors
+Total: 12 tests in 4 files
+
+playwright-affected: full suite: global_trigger (12/12 tests)
+
+
+Running 12 tests using 4 workers
+
+  ✘   2 tests/cart.spec.ts:6:3 › cart › starts empty @cart (5.1s)
+  ✘   3 tests/cart.spec.ts:12:3 › cart › adds one item @cart (5.1s)
+  ✘   1 tests/cart.spec.ts:21:3 › cart › adds two items @cart (5.1s)
+  ✘   4 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (5.1s)
+  ✘   8 tests/search.spec.ts:5:3 › search › lists every product @search (5.1s)
+  ✘   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (5.1s)
+  ✘   6 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.1s)
+  ✘   7 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.1s)
+  ✓  11 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (120ms)
+  ✓  12 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (119ms)
+  ✘   9 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (5.1s)
+  ✘  10 tests/search.spec.ts:11:3 › search › filters by name @search (5.1s)
+
+
+  1) tests/cart.spec.ts:6:3 › cart › starts empty @cart ────────────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('#cart-count')
+    Expected: "0"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" locator('#cart-count') with timeout 5000ms
+      - waiting for locator('#cart-count')
+
+
+       7 |     const cart = new CartPage(page);
+       8 |     await cart.open();
+    >  9 |     await expect(cart.count).toHaveText('0');
+         |                              ^
+      10 |   });
+      11 |
+      12 |   test('adds one item', async ({ page }) => {
+        at ./tests/cart.spec.ts:9:30
+
+    Error Context: test-results/cart-cart-starts-empty/error-context.md
+
+  2) tests/cart.spec.ts:12:3 › cart › adds one item @cart ──────────────────────────────────────────
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Add Coffee mug' })
+
+
+       at pages/search-page.ts:12
+
+      10 |
+      11 |   async add(name: string) {
+    > 12 |     await this.page.getByRole('button', { name: `Add ${name}` }).click();
+         |                                                                  ^
+      13 |   }
+      14 | }
+      15 |
+        at SearchPage.add (./tests/pages/search-page.ts:12:66)
+        at ./tests/cart.spec.ts:16:16
+
+    Error Context: test-results/cart-cart-adds-one-item/error-context.md
+
+  3) tests/cart.spec.ts:21:3 › cart › adds two items @cart ─────────────────────────────────────────
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Add Coffee mug' })
+
+
+       at pages/search-page.ts:12
+
+      10 |
+      11 |   async add(name: string) {
+    > 12 |     await this.page.getByRole('button', { name: `Add ${name}` }).click();
+         |                                                                  ^
+      13 |   }
+      14 | }
+      15 |
+        at SearchPage.add (./tests/pages/search-page.ts:12:66)
+        at ./tests/cart.spec.ts:25:16
+
+    Error Context: test-results/cart-cart-adds-two-items/error-context.md
+
+  4) tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout ────────────────────────────
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Add Coffee mug' })
+
+
+       at pages/search-page.ts:12
+
+      10 |
+      11 |   async add(name: string) {
+    > 12 |     await this.page.getByRole('button', { name: `Add ${name}` }).click();
+         |                                                                  ^
+      13 |   }
+      14 | }
+      15 |
+        at SearchPage.add (./tests/pages/search-page.ts:12:66)
+        at ./tests/checkout.spec.ts:10:16
+
+    Error Context: test-results/checkout-checkout-totals-two-items/error-context.md
+
+  5) tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout ───────────────────────────
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Add Fountain pen' })
+
+
+       at pages/search-page.ts:12
+
+      10 |
+      11 |   async add(name: string) {
+    > 12 |     await this.page.getByRole('button', { name: `Add ${name}` }).click();
+         |                                                                  ^
+      13 |   }
+      14 | }
+      15 |
+        at SearchPage.add (./tests/pages/search-page.ts:12:66)
+        at ./tests/checkout.spec.ts:19:16
+
+    Error Context: test-results/checkout-checkout-applies-a-coupon/error-context.md
+
+  6) tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ────────────────────────────
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Add Baseball cap' })
+
+
+       at pages/search-page.ts:12
+
+      10 |
+      11 |   async add(name: string) {
+    > 12 |     await this.page.getByRole('button', { name: `Add ${name}` }).click();
+         |                                                                  ^
+      13 |   }
+      14 | }
+      15 |
+        at SearchPage.add (./tests/pages/search-page.ts:12:66)
+        at ./tests/checkout.spec.ts:28:16
+
+    Error Context: test-results/checkout-checkout-places-an-order/error-context.md
+
+  7) tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout ──────────────────────
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Place order' })
+
+
+       at pages/checkout-page.ts:12
+
+      10 |
+      11 |   async placeOrder() {
+    > 12 |     await this.page.getByRole('button', { name: 'Place order' }).click();
+         |                                                                  ^
+      13 |   }
+      14 | }
+      15 |
+        at CheckoutPage.placeOrder (./tests/pages/checkout-page.ts:12:66)
+        at ./tests/checkout.spec.ts:36:20
+
+    Error Context: test-results/checkout-checkout-refuses-an-empty-cart/error-context.md
+
+  8) tests/search.spec.ts:5:3 › search › lists every product @search ───────────────────────────────
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('#results li')
+    Expected: 4
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('#results li') with timeout 5000ms
+      - waiting for locator('#results li')
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+       6 |     const shop = new SearchPage(page);
+       7 |     await shop.open();
+    >  8 |     await expect(shop.results).toHaveCount(4);
+         |                                ^
+       9 |   });
+      10 |
+      11 |   test('filters by name', async ({ page }) => {
+        at ./tests/search.spec.ts:8:32
+
+    Error Context: test-results/search-search-lists-every-product/error-context.md
+
+  9) tests/search.spec.ts:11:3 › search › filters by name @search ──────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Search products')
+
+
+       at pages/search-page.ts:7
+
+       5 |
+       6 |   async search(query: string) {
+    >  7 |     await this.page.getByLabel('Search products').fill(query);
+         |                                                   ^
+       8 |     await this.page.getByRole('button', { name: 'Search', exact: true }).click();
+       9 |   }
+      10 |
+        at SearchPage.search (./tests/pages/search-page.ts:7:51)
+        at ./tests/search.spec.ts:14:16
+
+    Error Context: test-results/search-search-filters-by-name/error-context.md
+
+  10) tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search ────────────
+
+    TimeoutError: locator.fill: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByLabel('Search products')
+
+
+       at pages/search-page.ts:7
+
+       5 |
+       6 |   async search(query: string) {
+    >  7 |     await this.page.getByLabel('Search products').fill(query);
+         |                                                   ^
+       8 |     await this.page.getByRole('button', { name: 'Search', exact: true }).click();
+       9 |   }
+      10 |
+        at SearchPage.search (./tests/pages/search-page.ts:7:51)
+        at ./tests/search.spec.ts:22:16
+
+    Error Context: test-results/search-search-shows-no-results-for-an-unknown-name/error-context.md
+
+  10 failed
+    tests/cart.spec.ts:6:3 › cart › starts empty @cart ─────────────────────────────────────────────
+    tests/cart.spec.ts:12:3 › cart › adds one item @cart ───────────────────────────────────────────
+    tests/cart.spec.ts:21:3 › cart › adds two items @cart ──────────────────────────────────────────
+    tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout ─────────────────────────────
+    tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout ────────────────────────────
+    tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ─────────────────────────────
+    tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout ───────────────────────
+    tests/search.spec.ts:5:3 › search › lists every product @search ────────────────────────────────
+    tests/search.spec.ts:11:3 › search › filters by name @search ───────────────────────────────────
+    tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search ──────────────
+  2 passed (16.5s)

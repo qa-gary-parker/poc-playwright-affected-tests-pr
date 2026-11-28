@@ -1,0 +1,24 @@
+Listing tests:
+  cart.spec.ts:6:3 › cart › starts empty
+  cart.spec.ts:12:3 › cart › adds one item
+  cart.spec.ts:21:3 › cart › adds two items
+  checkout.spec.ts:6:3 › checkout › totals two items
+  checkout.spec.ts:15:3 › checkout › applies a coupon
+  checkout.spec.ts:24:3 › checkout › places an order
+  checkout.spec.ts:33:3 › checkout › refuses an empty cart
+  search.spec.ts:5:3 › search › lists every product
+  search.spec.ts:11:3 › search › filters by name
+  search.spec.ts:19:3 › search › shows no results for an unknown name
+  smoke.spec.ts:4:3 › smoke › shows the shop heading
+  smoke.spec.ts:9:3 › smoke › loads without page errors
+Total: 12 tests in 4 files
+
+playwright-affected: selected (?:^|\s)(?:@smoke)(?=\s|$) (2/12 tests)
+
+
+Running 2 tests using 2 workers
+
+  ✓  1 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (86ms)
+  ✓  2 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (86ms)
+
+  2 passed (539ms)

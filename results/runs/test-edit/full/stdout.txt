@@ -1,0 +1,47 @@
+
+Running 12 tests using 4 workers
+
+  ✓   1 tests/cart.spec.ts:6:3 › cart › starts empty @cart (268ms)
+  ✓   4 tests/cart.spec.ts:12:3 › cart › adds one item @cart (344ms)
+  ✓   2 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (363ms)
+  ✓   3 tests/cart.spec.ts:21:3 › cart › adds two items @cart (370ms)
+  ✓   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (132ms)
+  ✓   8 tests/search.spec.ts:5:3 › search › lists every product @search (60ms)
+  ✓   7 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (98ms)
+  ✓   6 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (141ms)
+  ✓  10 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (96ms)
+  ✓  11 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (76ms)
+  ✓  12 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (62ms)
+  ✘   9 tests/search.spec.ts:11:3 › search › filters by name @search (5.1s)
+
+
+  1) tests/search.spec.ts:11:3 › search › filters by name @search ──────────────────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('#results li')
+    Expected substring: "Cap"
+    Received string:    "Baseball cap £12.00 Add Baseball cap"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('#results li') with timeout 5000ms
+      - waiting for locator('#results li')
+        14 × locator resolved to <li>…</li>
+           - unexpected value "Baseball cap £12.00 Add Baseball cap"
+
+
+      14 |     await shop.search('cap');
+      15 |     await expect(shop.results).toHaveCount(1);
+    > 16 |     await expect(shop.results).toContainText('Cap');
+         |                                ^
+      17 |   });
+      18 |
+      19 |   test('shows no results for an unknown name', async ({ page }) => {
+        at ./tests/search.spec.ts:16:32
+
+    Error Context: test-results/search-search-filters-by-name/error-context.md
+
+  1 failed
+    tests/search.spec.ts:11:3 › search › filters by name @search ───────────────────────────────────
+  11 passed (6.2s)

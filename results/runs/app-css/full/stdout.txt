@@ -1,0 +1,63 @@
+
+Running 12 tests using 4 workers
+
+  ✓   4 tests/cart.spec.ts:6:3 › cart › starts empty @cart (144ms)
+  ✓   3 tests/cart.spec.ts:12:3 › cart › adds one item @cart (235ms)
+  ✓   2 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (255ms)
+  ✓   1 tests/cart.spec.ts:21:3 › cart › adds two items @cart (257ms)
+  ✓   5 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (141ms)
+  ✓   8 tests/search.spec.ts:5:3 › search › lists every product @search (64ms)
+  ✓   9 tests/search.spec.ts:11:3 › search › filters by name @search (103ms)
+  ✓  10 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (95ms)
+  ✓  11 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (61ms)
+  ✓  12 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (59ms)
+  ✘   7 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.1s)
+  ✘   6 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.1s)
+
+
+  1) tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ────────────────────────────
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Place order' })
+
+
+       at pages/checkout-page.ts:12
+
+      10 |
+      11 |   async placeOrder() {
+    > 12 |     await this.page.getByRole('button', { name: 'Place order' }).click();
+         |                                                                  ^
+      13 |   }
+      14 | }
+      15 |
+        at CheckoutPage.placeOrder (./tests/pages/checkout-page.ts:12:66)
+        at ./tests/checkout.spec.ts:29:20
+
+    Error Context: test-results/checkout-checkout-places-an-order/error-context.md
+
+  2) tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout ──────────────────────
+
+    TimeoutError: locator.click: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Place order' })
+
+
+       at pages/checkout-page.ts:12
+
+      10 |
+      11 |   async placeOrder() {
+    > 12 |     await this.page.getByRole('button', { name: 'Place order' }).click();
+         |                                                                  ^
+      13 |   }
+      14 | }
+      15 |
+        at CheckoutPage.placeOrder (./tests/pages/checkout-page.ts:12:66)
+        at ./tests/checkout.spec.ts:36:20
+
+    Error Context: test-results/checkout-checkout-refuses-an-empty-cart/error-context.md
+
+  2 failed
+    tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ─────────────────────────────
+    tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout ───────────────────────
+  10 passed (5.9s)

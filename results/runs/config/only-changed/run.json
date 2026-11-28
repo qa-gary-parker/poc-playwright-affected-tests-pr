@@ -1,0 +1,6 @@
+{
+  "scenario": "config",
+  "variant": "only-changed",
+  "exitCode": 0,
+  "wallMs": 763
+}

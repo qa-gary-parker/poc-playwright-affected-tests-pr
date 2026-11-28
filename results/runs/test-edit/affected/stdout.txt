@@ -1,0 +1,57 @@
+Listing tests:
+  cart.spec.ts:6:3 › cart › starts empty
+  cart.spec.ts:12:3 › cart › adds one item
+  cart.spec.ts:21:3 › cart › adds two items
+  checkout.spec.ts:6:3 › checkout › totals two items
+  checkout.spec.ts:15:3 › checkout › applies a coupon
+  checkout.spec.ts:24:3 › checkout › places an order
+  checkout.spec.ts:33:3 › checkout › refuses an empty cart
+  search.spec.ts:5:3 › search › lists every product
+  search.spec.ts:11:3 › search › filters by name
+  search.spec.ts:19:3 › search › shows no results for an unknown name
+  smoke.spec.ts:4:3 › smoke › shows the shop heading
+  smoke.spec.ts:9:3 › smoke › loads without page errors
+Total: 12 tests in 4 files
+
+playwright-affected: selected (?:^|\s)(?:@smoke)(?=\s|$)|(?:^|\s)(?:search\.spec\.ts) (5/12 tests)
+
+
+Running 5 tests using 4 workers
+
+  ✓  1 tests/smoke.spec.ts:4:3 › smoke › shows the shop heading @smoke (144ms)
+  ✓  4 tests/search.spec.ts:5:3 › search › lists every product @search (143ms)
+  ✓  2 tests/search.spec.ts:19:3 › search › shows no results for an unknown name @search (200ms)
+  ✓  5 tests/smoke.spec.ts:9:3 › smoke › loads without page errors @smoke (61ms)
+  ✘  3 tests/search.spec.ts:11:3 › search › filters by name @search (5.2s)
+
+
+  1) tests/search.spec.ts:11:3 › search › filters by name @search ──────────────────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('#results li')
+    Expected substring: "Cap"
+    Received string:    "Baseball cap £12.00 Add Baseball cap"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('#results li') with timeout 5000ms
+      - waiting for locator('#results li')
+        14 × locator resolved to <li>…</li>
+           - unexpected value "Baseball cap £12.00 Add Baseball cap"
+
+
+      14 |     await shop.search('cap');
+      15 |     await expect(shop.results).toHaveCount(1);
+    > 16 |     await expect(shop.results).toContainText('Cap');
+         |                                ^
+      17 |   });
+      18 |
+      19 |   test('shows no results for an unknown name', async ({ page }) => {
+        at ./tests/search.spec.ts:16:32
+
+    Error Context: test-results/search-search-filters-by-name/error-context.md
+
+  1 failed
+    tests/search.spec.ts:11:3 › search › filters by name @search ───────────────────────────────────
+  4 passed (5.9s)

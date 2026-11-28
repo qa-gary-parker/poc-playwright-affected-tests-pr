@@ -1,0 +1,63 @@
+
+Running 4 tests using 4 workers
+
+  ✓  2 tests/checkout.spec.ts:15:3 › checkout › applies a coupon @checkout (221ms)
+  ✓  3 tests/checkout.spec.ts:6:3 › checkout › totals two items @checkout (222ms)
+  ✘  4 tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout (5.2s)
+  ✘  1 tests/checkout.spec.ts:24:3 › checkout › places an order @checkout (5.2s)
+
+
+  1) tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('#confirm')
+    Expected: "Order placed: 1 items"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" locator('#confirm') with timeout 5000ms
+      - waiting for locator('#confirm')
+
+
+      28 |     await shop.add('Baseball cap');
+      29 |     await checkout.placeOrder();
+    > 30 |     await expect(checkout.confirmation).toHaveText('Order placed: 1 items');
+         |                                         ^
+      31 |   });
+      32 |
+      33 |   test('refuses an empty cart', async ({ page }) => {
+        at ./tests/checkout.spec.ts:30:41
+
+    Error Context: test-results/checkout-checkout-places-an-order/error-context.md
+
+  2) tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout ──────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('#confirm')
+    Expected: "Your cart is empty"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" locator('#confirm') with timeout 5000ms
+      - waiting for locator('#confirm')
+
+
+      35 |     await checkout.open();
+      36 |     await checkout.placeOrder();
+    > 37 |     await expect(checkout.confirmation).toHaveText('Your cart is empty');
+         |                                         ^
+      38 |   });
+      39 | });
+      40 |
+        at ./tests/checkout.spec.ts:37:41
+
+    Error Context: test-results/checkout-checkout-refuses-an-empty-cart/error-context.md
+
+  2 failed
+    tests/checkout.spec.ts:24:3 › checkout › places an order @checkout ─────────────────────────────
+    tests/checkout.spec.ts:33:3 › checkout › refuses an empty cart @checkout ───────────────────────
+  2 passed (5.8s)

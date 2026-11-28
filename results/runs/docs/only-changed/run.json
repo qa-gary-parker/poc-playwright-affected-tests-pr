@@ -1,0 +1,6 @@
+{
+  "scenario": "docs",
+  "variant": "only-changed",
+  "exitCode": 0,
+  "wallMs": 621
+}

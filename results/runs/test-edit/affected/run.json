@@ -1,0 +1,6 @@
+{
+  "scenario": "test-edit",
+  "variant": "affected",
+  "exitCode": 1,
+  "wallMs": 7163
+}

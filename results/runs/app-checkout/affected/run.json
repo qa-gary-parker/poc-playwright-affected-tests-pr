@@ -1,0 +1,6 @@
+{
+  "scenario": "app-checkout",
+  "variant": "affected",
+  "exitCode": 1,
+  "wallMs": 6953
+}

@@ -1,0 +1,6 @@
+{
+  "scenario": "app-search",
+  "variant": "full",
+  "exitCode": 1,
+  "wallMs": 6350
+}

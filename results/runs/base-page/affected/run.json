@@ -1,0 +1,6 @@
+{
+  "scenario": "base-page",
+  "variant": "affected",
+  "exitCode": 1,
+  "wallMs": 17867
+}
