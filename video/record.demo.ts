@@ -611,7 +611,7 @@ const steps: Step[] = [
   {
     cap: 'Pull request #1: the coupon bug, in GitHub Actions',
     say: 'The repository has the coupon bug open as pull request one, and it ran for real in GitHub Actions.',
-    act: async (S) => { await S('clear'); await S('shot', shot('gh-run'), 'github.com · actions run 46187146156 · pull request #1', 'wide'); await S('ring', box('gh-run.trigger'), 'warn'); },
+    act: async (S) => { await S('clear'); await S('shot', shot('gh-run'), 'github.com · workflow run #2 (ID 46187146156) · pull request #1', 'wide'); await S('ring', box('gh-run.trigger'), 'warn'); },
   },
   {
     cap: 'Status: Failure',
