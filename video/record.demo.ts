@@ -23,6 +23,8 @@ const HQ = !!process.env.HQ;
 const GAP = 550;
 const GAP_IN = 380; // HQ: pause within a chapter
 const GAP_OUT = 1000; // HQ: pause before a new chapter
+// A step whose actions outlast its narration still shows its final state this long before the next step
+const HOLD = 1200;
 // FAST=1: no narration, one screenshot per step in out/frames, no video
 const FAST = !!process.env.FAST;
 // PLAN=1: render the narration, write the predicted out/narration.tsv and out/chapters.txt, no recording
@@ -776,7 +778,7 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
     await S('fresh');
     await step.act?.(S, page);
     const gap = HQ ? (steps[i + 1]?.ch || i === steps.length - 1 ? GAP_OUT : GAP_IN) : GAP;
-    await page.waitForTimeout(Math.max(0, lines[i].seconds * 1000 + gap - (Date.now() - began)));
+    await page.waitForTimeout(Math.max(HOLD, lines[i].seconds * 1000 + gap - (Date.now() - began)));
     if (FAST) {
       await page.waitForTimeout(1000);
       await page.screenshot({ path: path.join(outDir, 'frames', `${String(i + 1).padStart(2, '0')}.png`) });
