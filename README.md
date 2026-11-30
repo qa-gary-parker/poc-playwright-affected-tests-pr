@@ -65,3 +65,12 @@ npm run measure     # all scenarios; needs a clean working tree; rewrites result
 ```
 
 `npm run measure` exits 0. The runs inside it exit 1 when a scenario's bug fails a test.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Running Only the Affected Playwright Tests on a Pull Request: 4 Bugs That Exited 0](https://garyparker.dev/blog/run-only-affected-playwright-tests-pull-request)
+- Video: [youtu.be/1r8t4yONbUk](https://youtu.be/1r8t4yONbUk)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
